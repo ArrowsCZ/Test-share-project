@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IFox/src/CADShared/CADShared.shproj" />
+  <Project Path="IFox/src/IFoxCAD.AutoCad/ShareProject.csproj" />
+  <Project Path="TestShareProject/TestShareProject.csproj" />
+</Solution>
